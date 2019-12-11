@@ -1,0 +1,1 @@
+Does all pages have the same footer?
